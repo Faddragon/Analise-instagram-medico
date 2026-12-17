@@ -4,13 +4,14 @@ Uma skill que analisa o seu Instagram passo a passo. Em uma pergunta ela pede o 
 
 - para cada conteúdo: o que viu, 3 pontos fortes, 3 pontos frágeis, o que os comentários dizem e um ajuste já reescrito;
 - um relatório final com diagnóstico, notas, plano de 3 mudanças e 5 ganchos novos para a sua especialidade;
+- uma comparação com perfis que você admira (um de autoridade no seu nicho e, se quiser, um de fora da medicina de que você gosta do jeito de falar), com adaptações já escritas no seu tom;
 - alertas de conformidade com a Resolução CFM 2.454/2026 e a LGPD.
 
-Foi feita para gastar pouco da sua assinatura: um conteúdo por vez, prints recortados e cada etapa salva em arquivo (`instagram-analises/`). Uma análise completa usa, em média, 30 a 50 mil tokens.
+Foi feita para gastar pouco da sua assinatura: um conteúdo por vez, prints recortados e cada etapa salva em arquivo (`instagram-analises/`). Uma análise completa usa, em média, 30 a 50 mil tokens, e cada perfil de referência mais 15 a 25 mil.
 
 **Login:** você mesmo entra na sua conta do Instagram na janela do navegador da ferramenta. A skill nunca digita nem guarda senha.
 
-**Vídeo:** pelo navegador a IA vê o vídeo, mas não escuta o som. Para entender a fala, a skill pede sua autorização para instalar o ffmpeg e o Whisper (gratuitos) e transcreve o áudio no seu computador. Ela usa o seu próprio vídeo, pego da página do seu post ou do arquivo original. Sem isso, analisa pelo texto que aparece na tela.
+**Vídeo:** pelo navegador a IA vê o vídeo e lê o texto e as legendas na tela, mas não escuta o som. Para entender a fala, a skill pede sua autorização para instalar o ffmpeg e o Whisper (gratuitos) e transcreve o áudio no seu computador. Ela usa o seu próprio vídeo, pego da página do seu post ou do arquivo original. Sem isso, analisa pelo texto que aparece na tela.
 
 **Story:** a skill tenta abrir o link com você logado. Se o story já tiver sumido (24 horas), ela pede prints ou uma gravação de tela.
 
