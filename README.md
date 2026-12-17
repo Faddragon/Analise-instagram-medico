@@ -1,17 +1,18 @@
 # Análise de Instagram para médicos
 
-Uma skill que analisa o seu Instagram passo a passo. Ela pede o seu @ e os seus 3 principais conteúdos (**1 carrossel, 1 vídeo e 1 story**), olha cada slide, assiste ao vídeo (e transcreve o áudio, se você quiser), lê os comentários e entrega:
+Uma skill que analisa o seu Instagram passo a passo. Em uma pergunta ela pede o seu @, a sua especialidade e o seu objetivo. Depois pede, nesta ordem, **1 carrossel, 1 story e 1 vídeo**. Ela abre cada um no navegador da ferramenta (você pode assistir), olha os slides e as telas, lê os comentários e entrega:
 
-- pontos fortes e pontos frágeis de cada post e do perfil;
-- as 3 mudanças que mais rendem, com exemplo pronto;
-- 3 ganchos novos para a sua especialidade;
+- para cada conteúdo: o que viu, 3 pontos fortes, 3 pontos frágeis, o que os comentários dizem e um ajuste já reescrito;
+- um relatório final com diagnóstico, notas, plano de 3 mudanças e 5 ganchos novos para a sua especialidade;
 - alertas de conformidade com a Resolução CFM 2.454/2026 e a LGPD.
 
-Ela foi feita para gastar pouco da sua assinatura: analisa um post por vez, olha só alguns quadros do vídeo e salva cada etapa em arquivo (`instagram-analises/`). Uma análise completa usa, em média, 30 a 50 mil tokens.
+Foi feita para gastar pouco da sua assinatura: um conteúdo por vez, prints recortados e cada etapa salva em arquivo (`instagram-analises/`). Uma análise completa usa, em média, 30 a 50 mil tokens.
 
-**Para o vídeo:** se você colocar o arquivo do vídeo na pasta, a skill usa o `ffmpeg` (e, se você autorizar, o Whisper, que transcreve o áudio no seu computador). Ela pergunta antes de instalar qualquer coisa. Sem isso, ela olha o vídeo pelo navegador, sem som, e pede o roteiro.
+**Login:** você mesmo entra na sua conta do Instagram na janela do navegador da ferramenta. A skill nunca digita nem guarda senha.
 
-**Para o story:** story some em 24 horas e só aparece logado, então você manda prints ou uma gravação de tela.
+**Vídeo:** pelo navegador a IA vê o vídeo, mas não escuta o som. Para entender a fala, a skill pede sua autorização para instalar o ffmpeg e o Whisper (gratuitos) e transcreve o áudio no seu computador. Ela usa o seu próprio vídeo, pego da página do seu post ou do arquivo original. Sem isso, analisa pelo texto que aparece na tela.
+
+**Story:** a skill tenta abrir o link com você logado. Se o story já tiver sumido (24 horas), ela pede prints ou uma gravação de tela.
 
 Funciona no **Claude Code**, no **Codex**, no **Antigravity** e no **Gemini CLI**. Não precisa programar nada.
 
