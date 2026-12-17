@@ -1,12 +1,17 @@
 # Análise de Instagram para médicos
 
-Uma skill que analisa o seu Instagram e responde na hora:
+Uma skill que analisa o seu Instagram passo a passo. Ela pede o seu @ e os seus 3 principais conteúdos (**1 carrossel, 1 vídeo e 1 story**), olha cada slide, assiste ao vídeo (e transcreve o áudio, se você quiser), lê os comentários e entrega:
 
-- diagnóstico da bio e do perfil;
-- a fórmula dos posts que mais funcionaram;
+- pontos fortes e pontos frágeis de cada post e do perfil;
 - as 3 mudanças que mais rendem, com exemplo pronto;
-- 3 ganchos novos e 1 ideia de carrossel para a sua especialidade;
+- 3 ganchos novos para a sua especialidade;
 - alertas de conformidade com a Resolução CFM 2.454/2026 e a LGPD.
+
+Ela foi feita para gastar pouco da sua assinatura: analisa um post por vez, olha só alguns quadros do vídeo e salva cada etapa em arquivo (`instagram-analises/`). Uma análise completa usa, em média, 30 a 50 mil tokens.
+
+**Para o vídeo:** se você colocar o arquivo do vídeo na pasta, a skill usa o `ffmpeg` (e, se você autorizar, o Whisper, que transcreve o áudio no seu computador). Ela pergunta antes de instalar qualquer coisa. Sem isso, ela olha o vídeo pelo navegador, sem som, e pede o roteiro.
+
+**Para o story:** story some em 24 horas e só aparece logado, então você manda prints ou uma gravação de tela.
 
 Funciona no **Claude Code**, no **Codex**, no **Antigravity** e no **Gemini CLI**. Não precisa programar nada.
 
