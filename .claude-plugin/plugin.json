@@ -1,0 +1,9 @@
+{
+  "name": "instagram-medico",
+  "version": "1.0.0",
+  "description": "Analisa perfil e posts do Instagram de um médico e devolve diagnóstico, fórmula dos posts e próximos passos, sem violar CFM 2.454/2026 e LGPD.",
+  "license": "MIT",
+  "author": {
+    "name": "Francisco Dias"
+  }
+}

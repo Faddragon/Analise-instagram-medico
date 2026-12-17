@@ -1,0 +1,14 @@
+{
+  "name": "analise-instagram-medico",
+  "description": "Skill para o médico analisar o próprio Instagram (perfil e posts) dentro do Claude Code, com regras CFM e LGPD.",
+  "owner": {
+    "name": "Francisco Dias"
+  },
+  "plugins": [
+    {
+      "name": "instagram-medico",
+      "source": "./",
+      "description": "Analisa perfil e posts do Instagram de um médico e devolve diagnóstico, fórmula dos posts e próximos passos, sem violar CFM 2.454/2026 e LGPD."
+    }
+  ]
+}
