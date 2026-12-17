@@ -10,7 +10,55 @@ Uma skill que analisa o seu Instagram e responde na hora:
 
 Funciona no **Claude Code**, no **Codex**, no **Antigravity** e no **Gemini CLI**. Não precisa programar nada.
 
-**Resumo:** baixe esta pasta (Passo 1), abra a pasta na ferramenta que você usa (Passo 2) e escreva `analise meu perfil @seuperfil` (Passo 3).
+**Resumo:** instale a skill de dentro do app que você já usa (seção abaixo) ou baixe a pasta e abra na sua ferramenta (instalação manual). Depois escreva `analise meu perfil @seuperfil`.
+
+---
+
+## Jeito mais fácil: instalar de dentro do app (sem terminal)
+
+Abra o app que você já usa, siga o caminho dele e depois escreva `analise meu perfil @seuperfil`. Não precisa baixar pasta nem abrir terminal.
+
+### Claude (site claude.ai ou app para desktop, Mac e Windows)
+
+1. Vá em **Customize > Plugins** (ou abra direto: https://claude.ai/customize/plugins).
+2. Clique em **Add > Add marketplace** e cole: `Faddragon/Analise-instagram-medico`
+3. Adicione o plugin **instagram-medico**.
+
+Pronto: a skill fica na sua conta e aparece no chat, no Cowork e no Claude Code (app e terminal), sem instalar de novo. Para chamar direto, digite `/` e escolha **analisar-instagram**. Disponível nos planos pagos do Claude.
+
+### Codex (app para desktop)
+
+No app do Codex, cole esta mensagem:
+
+```
+$skill-installer install https://github.com/Faddragon/Analise-instagram-medico/tree/main/skills/analisar-instagram
+```
+
+O instalador de skills oficial do Codex baixa a skill e ela fica disponível a partir da próxima mensagem. Se ele pedir permissão para acessar a internet, aprove. Se der erro, use o texto da seção "Qualquer outro agente" abaixo.
+
+### Antigravity (app para desktop, Mac e Windows)
+
+O Antigravity não tem um instalador de skills dentro do app descrito na documentação oficial. O caminho é pedir ao próprio agente que instale. Abra o app, crie ou abra qualquer projeto e cole:
+
+```
+Baixe a pasta skills/analisar-instagram do repositório público https://github.com/Faddragon/Analise-instagram-medico e copie para ~/.gemini/config/skills/analisar-instagram/ (a pasta global de skills do Antigravity). Não altere o conteúdo do SKILL.md. Depois confirme que o arquivo ~/.gemini/config/skills/analisar-instagram/SKILL.md existe.
+```
+
+*(Caminho baseado na documentação oficial de skills do Antigravity; o método de pedir ao agente não é um fluxo oficial de instalação, então confira se o arquivo foi criado.)*
+
+### Qualquer outro agente (Gemini CLI, Cursor e similares)
+
+Cole no agente:
+
+```
+Baixe a pasta skills/analisar-instagram do repositório público https://github.com/Faddragon/Analise-instagram-medico e instale como skill global no local que você lê skills (por exemplo ~/.agents/skills/analisar-instagram/). Não altere o conteúdo do SKILL.md.
+```
+
+Se nada disso funcionar no seu app, use os passos abaixo.
+
+---
+
+## Instalação manual (pasta + ferramenta)
 
 ---
 
