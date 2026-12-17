@@ -38,13 +38,41 @@ Se não houver navegador, a skill avisa logo no início e pede prints de todos o
 
 Abra o app que você já usa, siga o caminho dele e depois escreva `analise meu perfil @seuperfil`. Não precisa baixar pasta nem abrir terminal.
 
-### Claude (site claude.ai ou app para desktop, Mac e Windows)
+### Claude Code (terminal) — um comando
 
-1. Vá em **Customize > Plugins** (ou abra direto: https://claude.ai/customize/plugins).
-2. Clique em **Add > Add marketplace** e cole: `Faddragon/Analise-instagram-medico`
+Com o Claude Code aberto, cole:
+
+```
+/plugin install instagram-medico --marketplace Faddragon/Analise-instagram-medico
+```
+
+Ou, direto no terminal, sem abrir o Claude:
+
+```
+claude plugin install instagram-medico --marketplace Faddragon/Analise-instagram-medico
+```
+
+Os dois são comandos oficiais do Claude Code (versão 2.1.275 ou mais nova; se der erro, atualize com `claude update`).
+
+### Claude app para desktop (aba Code) — uma mensagem
+
+Na aba **Code**, com qualquer pasta aberta, cole esta mensagem:
+
+```
+Instale a skill analisar-instagram para mim: baixe a pasta skills/analisar-instagram do repositório público https://github.com/Faddragon/Analise-instagram-medico e copie para ~/.claude/skills/analisar-instagram/ sem alterar o SKILL.md. Depois confirme que o arquivo existe.
+```
+
+O Claude baixa e instala sozinho na pasta pessoal de skills (`~/.claude/skills/`), que vale para o app e para o terminal. *(Esse é um pedido ao próprio Claude, não um instalador oficial; o resultado é o mesmo de copiar a pasta à mão. Prefere o caminho oficial? Use o de baixo.)*
+
+### Claude no site ou no chat do app (claude.ai, Cowork)
+
+No chat não existe comando de uma linha para instalar plugin; o caminho oficial são 3 cliques:
+
+1. Abra https://claude.ai/customize/plugins
+2. **Add > Add marketplace** e cole: `Faddragon/Analise-instagram-medico`
 3. Adicione o plugin **instagram-medico**.
 
-Pronto: a skill fica na sua conta e aparece no chat, no Cowork e no Claude Code (app e terminal), sem instalar de novo. Para chamar direto, digite `/` e escolha **analisar-instagram**. Disponível nos planos pagos do Claude.
+A skill fica na sua conta e aparece no chat, no Cowork e também no Claude Code, sem instalar de novo. Disponível nos planos pagos do Claude.
 
 ### Codex (app para desktop)
 
