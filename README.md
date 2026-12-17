@@ -14,6 +14,21 @@ Funciona no **Claude Code**, no **Codex**, no **Antigravity** e no **Gemini CLI*
 
 ---
 
+## Importante: a skill precisa de um navegador para ver o post
+
+Para ler os slides, as imagens e os comentários, a ferramenta precisa ter um **navegador** que a IA controle. Sem isso, ela só enxerga a tela de login do Instagram.
+
+- **Claude app para desktop (aba Code):** já tem navegador próprio.
+- **Claude Code no terminal:** abra com `claude --chrome` e instale a extensão [Claude in Chrome](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn).
+- **Chat do claude.ai:** só vê o post com a extensão Claude in Chrome. Sem ela, prefira o app para desktop.
+- **Codex e Antigravity:** use o navegador que a ferramenta oferecer.
+
+Se não houver navegador, a skill avisa logo no início e pede prints de todos os slides e dos comentários, em vez de analisar só a legenda.
+
+**Login:** post público abre sem login. Para ver mais comentários ou o seu perfil completo, **você mesmo** entra na sua conta na janela do navegador da ferramenta; a skill nunca digita nem guarda senha. Atenção: automação com a conta logada pode ir contra os termos de uso do Instagram, por isso a skill lê devagar, um post por vez, e nunca curte, comenta ou segue.
+
+---
+
 ## Jeito mais fácil: instalar de dentro do app (sem terminal)
 
 Abra o app que você já usa, siga o caminho dele e depois escreva `analise meu perfil @seuperfil`. Não precisa baixar pasta nem abrir terminal.
@@ -212,7 +227,8 @@ Depois é só pedir "analise meu perfil @seuperfil" em qualquer pasta, ou usar `
 - **A skill só lê.** Não curte, não comenta, não segue e não publica nada.
 - **Não pede nem guarda senha.** Ela não preenche o formulário de login do Instagram.
 - Lê no ritmo de uma pessoa (um post por vez, no máximo 6) e para se o Instagram pedir para esperar.
-- Se o seu navegador estiver logado na sua conta, a skill avisa antes: navegador automatizado logado pode ir contra os termos de uso do Instagram. O caminho mais seguro é a leitura do perfil público ou prints.
+- O login no Instagram é sempre feito por você. A skill avisa antes: navegador automatizado logado pode ir contra os termos de uso do Instagram. O caminho mais seguro é a leitura do post público ou prints.
+- Comentários são resumidos por tema, sem citar @ nem relato de saúde de ninguém (LGPD).
 - Números internos (alcance, salvamentos, visitas) vêm de prints do **Insights** ou da exportação oficial do Instagram (*Central de Contas > Suas informações e permissões > Baixar suas informações*).
 - Toda sugestão segue CFM 2.454/2026 e LGPD: sem promessa de resultado, sem antes e depois, sem dado de paciente, sem superlativo ("o melhor", "o único"). O médico revisa e aprova antes de publicar.
 
